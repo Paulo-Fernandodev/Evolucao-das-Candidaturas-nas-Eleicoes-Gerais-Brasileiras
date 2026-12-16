@@ -45,7 +45,7 @@ Quando um mesmo título aparece associado a cargos diferentes no mesmo ano, ele 
 
 A soma das candidaturas contabilizadas por cargo apresentou a seguinte evolução:
 
-| Ano | Total por cargo |
+| Ano | Total de candidatos |
 |---|---:|
 | 1998 | 13.791 |
 | 2002 | 16.206 |
